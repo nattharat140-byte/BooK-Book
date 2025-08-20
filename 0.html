@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BookBook - เว็บไซต์แนะนำหนังสือ นิยายรัก พัฒนาตนเอง ธุรกิจ และการ์ตูน">
+  <title>BookBook - แนะนำหนังสือ</title>
+  <style>
+    /* ----------------- Reset & Base Style ----------------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ----------------- Header ----------------- */
+    header {
+      background: #4f46e5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin-bottom: 5px;
+      font-size: 26px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    /* ----------------- Navigation ----------------- */
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px;
+      background: #e0e7ff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      padding: 8px 16px;
+      background: #6366f1;
+      color: white;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background: #4338ca;
+    }
+
+    /* ----------------- Sections ----------------- */
+    section {
+      padding: 30px 15px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+      color: #111827;
+    }
+
+    /* ----------------- Cards Layout ----------------- */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+      flex-grow: 1;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #1f2937;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .card a {
+      display: block;
+      text-align: center;
+      padding: 10px;
+      background: #4f46e5;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 0 0 12px 12px;
+      transition: background 0.3s ease;
+    }
+
+    .card a:hover {
+      background: #3730a3;
+    }
+
+    /* ----------------- Footer ----------------- */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #e0e7ff;
+      color: #333;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    /* ----------------- Responsive ----------------- */
+    @media (max-width: 500px) {
+      header h1 {
+        font-size: 20px;
+      }
+
+      nav a {
+        font-size: 13px;
+        padding: 6px 12px;
+      }
+
+      .card img {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>📚 BookBook แนะนำหนังสือ</h1>
+    <p>เลือกหมวดหมู่ที่คุณสนใจ</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#romance">นิยายรัก</a>
+    <a href="#self">พัฒนาตนเอง</a>
+    <a href="#business">ธุรกิจ</a>
+    <a href="#comic">การ์ตูน</a>
+  </nav>
+
+  <!-- Romance Section -->
+  <section id="romance">
+    <h2>❤️ นิยายรัก</h2>
+    <div class="container">
+      <div class="card">
+        <img src="https://picsum.photos/200/280?random=1" alt="Book">
+        <div class="card-content">
+          <h3>เพียงแค่ยังรัก</h3>
+          <p>นิยายรักอบอุ่นปนเศร้า เรื่องราวของการรอคอยและความหวัง...</p>
+        </div>
+        <a href="#">สั่งซื้อ</a>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/200/280?random=2" alt="Book">
+        <div class="card-content">
+          <h3>คืนไร้ดาว</h3>
+          <p>ความรักที่ซ่อนอยู่ในความมืด และการค้นหาหัวใจแท้จริง...</p>
+        </div>
+        <a href="#">สั่งซื้อ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Self Improvement Section -->
+  <section id="self">
+    <h2>🌱 พัฒนาตนเอง</h2>
+    <div class="container">
+      <div class="card">
+        <img src="https://picsum.photos/200/280?random=3" alt="Book">
+        <div class="card-content">
+          <h3>เชื่อในตัวเอง</h3>
+          <p>แรงบันดาลใจสู่ความสำเร็จ สำหรับคนที่อยากเติบโต...</p>
+        </div>
+        <a href="#">สั่งซื้อ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Section -->
+  <section id="business">
+    <h2>💼 ธุรกิจ</h2>
+    <div class="container">
+      <div class="card">
+        <img src="https://picsum.photos/200/280?random=4" alt="Book">
+        <div class="card-content">
+          <h3>คิดแบบเจ้าของกิจการ</h3>
+          <p>เคล็ดลับความสำเร็จของนักธุรกิจ ที่คุณทำตามได้จริง...</p>
+        </div>
+        <a href="#">สั่งซื้อ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comic Section -->
+  <section id="comic">
+    <h2>🎨 การ์ตูน</h2>
+    <div class="container">
+      <div class="card">
+        <img src="https://picsum.photos/200/280?random=5" alt="Book">
+        <div class="card-content">
+          <h3>การผจญภัยของโคโค่</h3>
+          <p>แฟนตาซีเบาสมอง อ่านสนุก เพลิดเพลินทั้งวัน...</p>
+        </div>
+        <a href="#">สั่งซื้อ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 BookBook. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
